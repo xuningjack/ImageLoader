@@ -1,6 +1,10 @@
 # ImageLoader
 Custom interface picture loading module, which supports Glide and so on（自定义接口的图片加载工具module，支持 Glide等）  
 
+### 项目架构：
+<img src="architecture.png" alt="项目整体架构图" >
+
+
 效果图：  
 ![Alt text](https://github.com/xuningjack/ImageLoader/raw/master/image/image.jpg)    
 
