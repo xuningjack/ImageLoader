@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">ImageLoaderProject</string>
+    <string name="engine_coil">当前引擎：Coil 3（现代主流默认实现）</string>
+    <string name="engine_glide">当前引擎：Glide 5（备选兼容实现）</string>
+    <string name="switch_engine">切换引擎并重新加载</string>
+    <string name="desc_normal_image">直角图片展示</string>
+    <string name="desc_round_image">圆角图片展示</string>
 </resources>
